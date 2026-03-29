@@ -1,0 +1,15 @@
+{
+  "@ENV": ".env",
+  "address": "0.0.0.0:8080",
+  "//domain": "http://localhost:8080",
+  "domain": "https://krwasa.bot.nu",
+  "discord": {
+    "token": "@ENV.DISCORD_BOT_TOKEN",
+    "guildId": "1440644784958996482",
+
+    "client": {
+      "id": "@ENV.DISCORD_CLIENT_ID",
+      "secret": "@ENV.DISCORD_CLIENT_SECRET"
+    }
+  }
+}
